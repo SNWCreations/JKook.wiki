@@ -1,0 +1,39 @@
+# JKook 开发文档
+
+JKook，一个 [Kook](https://kookapp.cn) 的 API 规范、以及 Kook 机器人开发框架。
+
+## 入门教程
+
+见 [Hello JKook!](HelloJKook.md)
+
+## Bot 格式
+
+见 [JKook 机器人格式规范](BotFormat.md)
+
+## Javadoc 快速索引
+
+本节旨在提供 JKook 框架中常用类、包的快速索引，始终以最新的 API 版本为基础作链接索引。
+
+以下文字可以点击。
+
+[Javadoc Overview](https://jitpack.io/com/github/SNWCreations/JKook/latest/javadoc/)
+
+[BaseBot (一个实现了 Bot 接口的类)](https://javadoc.jitpack.io/com/github/SNWCreations/JKook/latest/javadoc/snw/jkook/bot/BaseBot.html)
+
+[FileConfiguration (表示一个配置文件的类)](https://javadoc.jitpack.io/com/github/SNWCreations/JKook/latest/javadoc/snw/jkook/config/file/FileConfiguration.html)
+
+[Message (表示一条消息的类)](https://javadoc.jitpack.io/com/github/SNWCreations/JKook/latest/javadoc/snw/jkook/message/package-summary.html)
+
+[事件包 (snw.jkook.event 包)](https://javadoc.jitpack.io/com/github/SNWCreations/JKook/latest/javadoc/snw/jkook/event/package-summary.html)
+
+[调度器包 (snw.jkook.scheduler 包)](https://javadoc.jitpack.io/com/github/SNWCreations/JKook/latest/javadoc/snw/jkook/scheduler/package-summary.html)
+
+## 实现规范
+
+见 [JKook 实现规范](ImplSpec.md)
+
+## 还有问题？
+
+请在 [JKook's Issue Tracker](https://github.com/SNWCreations/JKook/issues) 提问。
+
+或者在 「KOOK」 开发者内测 服务器里与我交谈。
