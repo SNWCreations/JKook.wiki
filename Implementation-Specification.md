@@ -23,7 +23,7 @@
 
 这两个类，前者表示一个 Bot ，后者用于加载一个 Bot (是 `BotLoader` 的标准实现) 。
 
-后者使用了 SnakeYAML 解析目标 JAR 内的 `bot.yml` 。符合 [JKook 机器人格式规范](BotFormat.md) 。
+后者使用了 SnakeYAML 解析目标 JAR 内的 `bot.yml` 。符合 [JKook 机器人格式规范](https://github.com/SNWCreations/JKook/wiki/Bot-Format) 。
 
 * 若想定义全新的 JKook Bot 格式，请自行实现 `Bot` 和 `BotLoader` 类。***但我们不推荐这样做！***
 
