@@ -4,11 +4,11 @@ JKook，一个 [Kook](https://kookapp.cn) 的 API 规范、以及 Kook 机器人
 
 ## 入门教程
 
-见 [Hello JKook!](HelloJKook.md)
+见 [Hello JKook!](https://github.com/SNWCreations/JKook/wiki/%22Hello-JKook!%22)
 
 ## Bot 格式
 
-见 [JKook 机器人格式规范](BotFormat.md)
+见 [JKook 机器人格式规范](https://github.com/SNWCreations/JKook/wiki/Bot-Format)
 
 ## Javadoc 快速索引
 
@@ -18,19 +18,19 @@ JKook，一个 [Kook](https://kookapp.cn) 的 API 规范、以及 Kook 机器人
 
 [Javadoc Overview](https://jitpack.io/com/github/SNWCreations/JKook/latest/javadoc/)
 
-[BaseBot (一个实现了 Bot 接口的类)](https://javadoc.jitpack.io/com/github/SNWCreations/JKook/latest/javadoc/snw/jkook/bot/BaseBot.html)
+[BaseBot (一个实现了 Bot 接口的类)](https://javadoc.jitpack.io/com/github/SNWCreations/JKook/0.6.3/javadoc/snw/jkook/bot/BaseBot.html)
 
-[FileConfiguration (表示一个配置文件的类)](https://javadoc.jitpack.io/com/github/SNWCreations/JKook/latest/javadoc/snw/jkook/config/file/FileConfiguration.html)
+[FileConfiguration (表示一个配置文件的类)](https://javadoc.jitpack.io/com/github/SNWCreations/JKook/0.6.3/javadoc/snw/jkook/config/file/FileConfiguration.html)
 
-[Message (表示一条消息的类)](https://javadoc.jitpack.io/com/github/SNWCreations/JKook/latest/javadoc/snw/jkook/message/package-summary.html)
+[Message (表示一条消息的类)](https://javadoc.jitpack.io/com/github/SNWCreations/JKook/0.6.3/javadoc/snw/jkook/message/package-summary.html)
 
-[事件包 (snw.jkook.event 包)](https://javadoc.jitpack.io/com/github/SNWCreations/JKook/latest/javadoc/snw/jkook/event/package-summary.html)
+[事件包 (snw.jkook.event 包)](https://javadoc.jitpack.io/com/github/SNWCreations/JKook/0.6.3/javadoc/snw/jkook/event/package-summary.html)
 
-[调度器包 (snw.jkook.scheduler 包)](https://javadoc.jitpack.io/com/github/SNWCreations/JKook/latest/javadoc/snw/jkook/scheduler/package-summary.html)
+[调度器包 (snw.jkook.scheduler 包)](https://javadoc.jitpack.io/com/github/SNWCreations/JKook/0.6.3/javadoc/snw/jkook/scheduler/package-summary.html)
 
 ## 实现规范
 
-见 [JKook 实现规范](ImplSpec.md)
+见 [JKook 实现规范](https://github.com/SNWCreations/JKook/wiki/Implementation-Specification)
 
 ## 还有问题？
 
