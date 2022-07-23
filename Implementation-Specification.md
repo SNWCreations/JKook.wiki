@@ -54,7 +54,7 @@ public BaseBot(
 ) 
 ```
 
-其中 `HttpAPI` 是一个 `interface` ，需要你的实现提供，所以 `BotClassLoader` 也就是一个 `abstract` 的类了 (因为 API 没有 HttpAPI 的实现，*那不是我们该做的*)。
+其中 `HttpAPI` 是一个 `interface` ，需要你的实现提供，所以 `BotClassLoader` 也就是一个 `abstract` 的类了 (因为 API 没有 HttpAPI 的实现，*那不是 JKook API 该做的*)。
 
 实现了 `BotClassLoader` ，你的 JKook 实现也就完成了第一步。
 
