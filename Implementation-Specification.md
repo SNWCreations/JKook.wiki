@@ -15,7 +15,7 @@
 
 ![](https://pic.imgdb.cn/item/62ce791cf54cd3f937d5419b.png)
 
-## 如何加载一个 Bot ？
+## 如何加载一个 Plugin ？
 
 看看 `snw.jkook.plugin` 包。
 
