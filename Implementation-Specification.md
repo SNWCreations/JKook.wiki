@@ -44,11 +44,11 @@ protected abstract <T extends Plugin> T construct(
 
 ```java
 public BasePlugin(
-    File configFile,
-    File dataFolder,
-    HttpAPI httpAPI,
-    BotDescription description,
-    File file
+     File configFile,
+     File dataFolder,
+     PluginDescription description,
+     File file,
+     Logger logger
 ) 
 ```
 
