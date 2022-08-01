@@ -22,7 +22,7 @@ bot.yml 的内容如下:
 name: ExampleBot # 你的 Bot 的名称
 version: 0.1.0 # 你的 Bot 的版本
 authors: ["SNWCreations"] # 作者列表
-main: snw.examplebot.Main # 主类的完全限定名，指定的类需要是 snw.jkook.bot.Bot 的子类
+main: snw.examplebot.Main # 主类的完全限定名，指定的类需要是 snw.jkook.plugin.Plugin 的子类
 ```
 
 Main.java 中的内容如下:
@@ -32,7 +32,7 @@ package snw.examplebot;
 
 // import 忽略
 
-public class Main extends BaseBot {
+public class Main extends BasePlugin {
     @Override
     public void onEnable() {
         getLogger().info("Hello world");
