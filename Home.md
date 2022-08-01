@@ -6,7 +6,7 @@ JKook，一个 [Kook](https://kookapp.cn) 的 API 规范、以及 Kook 机器人
 
 见 [Hello JKook!](https://github.com/SNWCreations/JKook/wiki/%22Hello-JKook!%22)
 
-## Bot 格式
+## Plugin 格式
 
 见 [JKook 机器人插件格式规范](https://github.com/SNWCreations/JKook/wiki/Plugin-Format)
 
