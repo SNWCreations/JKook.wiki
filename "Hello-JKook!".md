@@ -1,8 +1,8 @@
 # "Hello JKook!"
 
-本节将会教您从 0 开始制作一个基于 JKook 的，超级简单的 Kook 机器人。
+本节将会教您从 0 开始制作一个基于 JKook 的，超级简单的 Kook 机器人插件。
 
-我们让这个机器人实现了一个简单的 `/ping` 命令。
+我们让这个插件实现了一个简单的 `/ping` 命令。
 
 效果是：当您在某服务器的任何文字频道发送了内容为 "/ping" 的聊天信息，机器人将会向您发送一条私信，内容为 "PONG!" 。
 
@@ -24,7 +24,7 @@ _前提是我们的机器人需要在这个服务器里。_
 
 ## 声明 Bot
 
-请新建一个 Java 类，使其继承 `BaseBot` 类 (位于 snw.jkook.bot 包下)。API 实现在读取您的 Bot JAR 时会构造这个类的实例来表示您的 Bot 。
+请新建一个 Java 类，使其继承 `BasePlugin` 类 (位于 snw.jkook.plugin 包下)。API 实现在读取您的 JAR 时会构造这个类的实例来表示您的 Plugin 。
 
 之后的内容将此次新建的 Java 类命名为**核心类 (Core Class)**。
 
@@ -35,7 +35,7 @@ package snw.pingbot;
 
 // import 被忽略
 
-public class Main extends BaseBot {
+public class Main extends BasePlugin {
     @Override
     public void onLoad() {
         // 重写 onLoad 并不是必须的，但是您可以在此阶段做一些初始化工作，比如解压默认的配置文件 (saveDefaultConfig)
@@ -55,7 +55,7 @@ public class Main extends BaseBot {
 }
 ```
 
-之后，请在 src\main\resources 下创建一个名为 bot.yml 的文件，用以下内容填充。
+之后，请在 src\main\resources 下创建一个名为 plugin.yml 的文件，用以下内容填充。
 
 ```yml
 name: PingBot
@@ -70,7 +70,7 @@ main: <Your Core Class path> # e.g. snw.pingbot.Main
 
 首先，`/ping` 是一个命令，如何在 JKook 里编写一个命令呢？
 
-用 [JKookCommand](https://javadoc.jitpack.io/com/github/SNWCreations/JKook/0.6.3/javadoc/snw/jkook/command/JKookCommand.html) 类 (位于 `snw.jkook.command` 包下)。
+用 [JKookCommand](https://javadoc.jitpack.io/com/github/SNWCreations/JKook/0.27.0/javadoc/snw/jkook/command/JKookCommand.html) 类 (位于 `snw.jkook.command` 包下)。
 
 现在让我们看看 `JKookCommand` 类的**重要**方法 `setExecutor` 。
 
@@ -98,6 +98,10 @@ new JKookCommand("blah")
     )
     .register(); // 注册命令
 ```
+
+自 0.26.0 起，也提供了另一种方法: JKookCommand#executesUser 。
+
+其接受一个 UserCommandExecutor 参数，可以用 lambda 实现。
 
 ## 问题分析
 
@@ -132,7 +136,7 @@ new JKookCommand("blah")
 new JKookCommand("ping")
     .setExecutor(
         (sender, args, message) -> {
-            if (sender instanceof User) { // 确保是个 Kook 用户在执行此命令
+            if (sender instanceof User) { // 确保是个 Kook 用户在执行此命令, 现在更推荐 executesUser 方法
                 ((User) sender).sendPrivateMessage(
                     new TextComponent("PONG!"); // Component 表示一个聊天组件，见 snw.jkook.message.component 包
                 ); // 发送私信
@@ -154,7 +158,7 @@ package snw.pingbot;
 
 // import 被忽略
 
-public class Main extends BaseBot {
+public class Main extends BasePlugin {
     @Override
     public void onLoad() {
         // 重写 onLoad 并不是必须的，但是您可以在此阶段做一些初始化工作，比如解压默认的配置文件 (saveDefaultConfig)
@@ -200,6 +204,6 @@ Build 一下，拿着 JAR 到一个 API 实现那里去试试吧！
 我们提到了以下内容:
 
 * 一个简单的 JKook 开发环境的准备
-* 一个 Bot 应该如何声明
+* 一个 Plugin 应该如何声明
 * 如何在 JKook 里注册命令
 * Logger 的简单使用
