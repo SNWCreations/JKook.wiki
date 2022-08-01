@@ -22,7 +22,7 @@ _前提是我们的机器人需要在这个服务器里。_
 
 然后，根据 [JKook 仓库](https://github.com/SNWCreations/JKook) 的 [README](https://github.com/SNWCreations/JKook/blob/main/README.md) 所提供的安装教程，将 JKook 工件作为您的项目的依赖项。
 
-## 声明 Bot
+## 声明 Plugin
 
 请新建一个 Java 类，使其继承 `BasePlugin` 类 (位于 snw.jkook.plugin 包下)。API 实现在读取您的 JAR 时会构造这个类的实例来表示您的 Plugin 。
 
