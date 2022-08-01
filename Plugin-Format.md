@@ -1,6 +1,6 @@
 # JKook 机器人格式规范
 
-本文叙述了基本的 JKook 机器人格式规范，即如何声明一个 JKook Bot 。
+本文叙述了基本的 JKook 机器人格式规范，即如何声明一个 JKook Plugin 。
 
 首先，JKook 的实现加载的应该是一个 JAR (Java ARchive) 。
 
@@ -9,26 +9,26 @@
 ```txt
 Bot.JAR
 |
-| bot.yml // Bot 元数据
+| plugin.yml // Bot 元数据
 |   
 \---snw
     \---examplebot
             Main.java // Bot 主类
 ```
 
-bot.yml 的内容如下:
+plugin.yml 的内容如下:
 
 ```yml
-name: ExampleBot # 你的 Bot 的名称
+name: ExamplePlugin # 你的 Bot 的名称
 version: 0.1.0 # 你的 Bot 的版本
 authors: ["SNWCreations"] # 作者列表
-main: snw.examplebot.Main # 主类的完全限定名，指定的类需要是 snw.jkook.plugin.Plugin 的子类
+main: snw.example.Main # 主类的完全限定名，指定的类需要是 snw.jkook.plugin.Plugin 的子类
 ```
 
 Main.java 中的内容如下:
 
 ```java
-package snw.examplebot;
+package snw.example;
 
 // import 忽略
 
