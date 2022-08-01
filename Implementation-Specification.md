@@ -17,35 +17,33 @@
 
 ## 如何加载一个 Bot ？
 
-看看 `snw.jkook.bot` 包。
+看看 `snw.jkook.plugin` 包。
 
-有两个类很重要，`BaseBot` 和 `BotClassLoader` 。
+有两个类很重要，`BasePlugin` 和 `PluginClassLoader` 。
 
-这两个类，前者表示一个 Bot ，后者用于加载一个 Bot (是 `BotLoader` 的标准实现) 。
+这两个类，前者表示一个 Plugin ，后者用于加载一个 Plugin (是 `snw.jkook.plugin.PluginLoader` 的标准实现) 。
 
-后者使用了 SnakeYAML 解析目标 JAR 内的 `bot.yml` 。符合 [JKook 机器人格式规范](https://github.com/SNWCreations/JKook/wiki/Bot-Format) 。
+后者使用了 SnakeYAML 解析目标 JAR 内的 `plugin.yml` 。符合 [JKook 机器人格式规范](https://github.com/SNWCreations/JKook/wiki/Bot-Format) 。
 
-* 若想定义全新的 JKook Bot 格式，请自行实现 `Bot` 和 `BotLoader` 类。***但我们不推荐这样做！***
+* 若想定义全新的 JKook Plugin 格式，请自行实现 `Plugin` 和 `PluginLoader` 类。***但我们不推荐这样做！***
 
-很容易看出 `BotClassLoader` 是一个 `abstract` 类。
+很容易看出 `PluginClassLoader` 是一个 `abstract` 类。
 
 有一个方法是 `abstract` 的，且等待你实现的，它的签名如下:
 
 ```java
-protected abstract <T extends Bot> T construct(
+protected abstract <T extends Plugin> T construct(
     Class<T> cls,
-    BotDescription description,
-    String token
+    BotDescription description
 ) throws Exception;
 ```
 
 为什么这个是 abstract 的呢？
 
-这你就要看 `BaseBot` 的构造器了，其签名如下:
+这你就要看 `BasePlugin` 的构造器了，其签名如下:
 
 ```java
-public BaseBot(
-    String token,
+public BasePlugin(
     File configFile,
     File dataFolder,
     HttpAPI httpAPI,
@@ -54,9 +52,9 @@ public BaseBot(
 ) 
 ```
 
-其中 `HttpAPI` 是一个 `interface` ，需要你的实现提供，所以 `BotClassLoader` 也就是一个 `abstract` 的类了 (因为 API 没有 HttpAPI 的实现，*那不是 JKook API 该做的*)。
+其中 `HttpAPI` 是一个 `interface` ，需要你的实现提供，所以 `PluginClassLoader` 也就是一个 `abstract` 的类了 (因为 API 没有 HttpAPI 的实现，*那不是 JKook API 该做的*)。
 
-实现了 `BotClassLoader` ，你的 JKook 实现也就完成了第一步。
+实现了 `PluginClassLoader` ，你的 JKook 实现也就完成了第一步。
 
 ## JKook 内元素的实现
 
