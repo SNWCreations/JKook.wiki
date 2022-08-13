@@ -32,6 +32,10 @@ JKook，一个 [Kook](https://kookapp.cn) 的 API 规范、以及 Kook 机器人
 
 见 [JKook 实现规范](https://github.com/SNWCreations/JKook/wiki/Implementation-Specification)
 
+## 现有实现
+
+[SNWCreations/KookBC](https://github.com/SNWCreations/KookBC)
+
 ## 还有问题？
 
 请在 [JKook's Issue Tracker](https://github.com/SNWCreations/JKook/issues) 提问。
