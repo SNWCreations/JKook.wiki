@@ -1,6 +1,6 @@
-# JKook 机器人格式规范
+# JKook 插件格式规范
 
-本文叙述了基本的 JKook 机器人格式规范，即如何声明一个 JKook Plugin 。
+本文叙述了基本的 JKook 插件格式规范，即如何声明一个 JKook 插件。
 
 首先，JKook 的实现加载的应该是一个 JAR (Java ARchive) 。
 
