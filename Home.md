@@ -40,4 +40,4 @@ JKook，一个 [Kook](https://kookapp.cn) 的 API 规范、以及 Kook 机器人
 
 请在 [JKook's Issue Tracker](https://github.com/SNWCreations/JKook/issues) 提问。
 
-或者在 「KOOK」 开发者内测 服务器里与我交谈。
+或者在 「KOOK」 开发者中心 服务器里与我交谈。
