@@ -42,7 +42,7 @@ graph TD;
     wsThreadLoop -- 定时任务 --> ping(发出 PING 请求);
     ping-->pong(收到 PONG);
     pong-->istimeout{是否在超时状态?}
-    istimeout -- 是 --> timeoutfalse(取消超时状态, 发出 RESUME 请求包);
+    istimeout -- 是 --> timeoutfalse(取消超时状态);
     ping-->nopong(未收到 PONG);
     nopong-->timeout(进入超时状态);
     timeout-- 尝试 2 次 -->ping;
