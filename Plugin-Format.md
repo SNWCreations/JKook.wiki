@@ -22,6 +22,7 @@ plugin.yml 的内容如下:
 name: ExamplePlugin # 你的 Bot 的名称
 version: 0.1.0 # 你的 Bot 的版本
 authors: ["SNWCreations"] # 作者列表
+api-version: 0.37.2 # 插件使用的 API 版本
 main: snw.example.Main # 主类的完全限定名，指定的类需要是 snw.jkook.plugin.Plugin 的子类
 ```
 
