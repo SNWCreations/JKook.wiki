@@ -62,6 +62,7 @@ name: PingBot
 version: 0.1.0
 authors: ["<Your Name>"] # e.g. ["SNWCreations"]
 main: <Your Core Class path> # e.g. snw.pingbot.Main
+api-version: 0.37.3 # 注意，这个必不可少!
 ```
 
 ## 用到的 JKook 内容解读
@@ -70,7 +71,7 @@ main: <Your Core Class path> # e.g. snw.pingbot.Main
 
 首先，`/ping` 是一个命令，如何在 JKook 里编写一个命令呢？
 
-用 [JKookCommand](https://javadoc.jitpack.io/com/github/SNWCreations/JKook/0.27.0/javadoc/snw/jkook/command/JKookCommand.html) 类 (位于 `snw.jkook.command` 包下)。
+用 [JKookCommand](https://javadoc.jitpack.io/com/github/SNWCreations/JKook/0.37.3/javadoc/snw/jkook/command/JKookCommand.html) 类 (位于 `snw.jkook.command` 包下)。
 
 现在让我们看看 `JKookCommand` 类的**重要**方法 `setExecutor` 。
 
