@@ -139,7 +139,7 @@ new JKookCommand("ping")
         (sender, args, message) -> {
             if (sender instanceof User) { // 确保是个 Kook 用户在执行此命令, 现在更推荐 executesUser 方法
                 ((User) sender).sendPrivateMessage(
-                    new TextComponent("PONG!"); // Component 表示一个聊天组件，见 snw.jkook.message.component 包
+                    new TextComponent("PONG!") // Component 表示一个聊天组件，见 snw.jkook.message.component 包
                 ); // 发送私信
             }
             else {
