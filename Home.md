@@ -6,7 +6,8 @@ JKook，一个 [KOOK](https://kookapp.cn) 的 API 规范、以及 Kook 机器人
 
 [JKook Tutorial](https://github.com/SNWCreations/JKookTutorial)
 
-~~见 [Hello JKook!](https://github.com/SNWCreations/JKook/wiki/%22Hello-JKook!%22)~~
+~~[Hello JKook!](https://github.com/SNWCreations/JKook/wiki/%22Hello-JKook!%22)~~
+* 不再推荐。但如果只想了解一下最小示例还是可以看看的。
 
 ## Plugin 格式
 
