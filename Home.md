@@ -1,10 +1,12 @@
 # JKook 开发文档
 
-JKook，一个 [Kook](https://kookapp.cn) 的 API 规范、以及 Kook 机器人开发框架。
+JKook，一个 [KOOK](https://kookapp.cn) 的 API 规范、以及 Kook 机器人开发框架。
 
 ## 入门教程
 
-见 [Hello JKook!](https://github.com/SNWCreations/JKook/wiki/%22Hello-JKook!%22)
+[JKook Tutorial](https://github.com/SNWCreations/JKookTutorial)
+
+~~见 [Hello JKook!](https://github.com/SNWCreations/JKook/wiki/%22Hello-JKook!%22)~~
 
 ## Plugin 格式
 
@@ -18,15 +20,15 @@ JKook，一个 [Kook](https://kookapp.cn) 的 API 规范、以及 Kook 机器人
 
 [Javadoc Overview](https://jitpack.io/com/github/SNWCreations/JKook/latest/javadoc/)
 
-[BasePlugin (一个实现了 Plugin 接口的类)](https://javadoc.jitpack.io/com/github/SNWCreations/JKook/0.37.5/javadoc/snw/jkook/plugin/BasePlugin.html)
+[BasePlugin (一个实现了 Plugin 接口的类)](https://javadoc.jitpack.io/com/github/SNWCreations/JKook/0.48.0/javadoc/snw/jkook/plugin/BasePlugin.html)
 
-[FileConfiguration (表示一个配置文件的类)](https://javadoc.jitpack.io/com/github/SNWCreations/JKook/0.37.5/javadoc/snw/jkook/config/file/FileConfiguration.html)
+[FileConfiguration (表示一个配置文件的类)](https://javadoc.jitpack.io/com/github/SNWCreations/JKook/0.48.0/javadoc/snw/jkook/config/file/FileConfiguration.html)
 
-[Message (表示一条消息的类)](https://javadoc.jitpack.io/com/github/SNWCreations/JKook/0.37.5/javadoc/snw/jkook/message/package-summary.html)
+[Message (表示一条消息的类)](https://javadoc.jitpack.io/com/github/SNWCreations/JKook/0.48.0/javadoc/snw/jkook/message/package-summary.html)
 
-[事件包 (snw.jkook.event 包)](https://javadoc.jitpack.io/com/github/SNWCreations/JKook/0.37.5/javadoc/snw/jkook/event/package-summary.html)
+[事件包 (snw.jkook.event 包)](https://javadoc.jitpack.io/com/github/SNWCreations/JKook/0.48.0/javadoc/snw/jkook/event/package-summary.html)
 
-[调度器包 (snw.jkook.scheduler 包)](https://javadoc.jitpack.io/com/github/SNWCreations/JKook/0.37.5/javadoc/snw/jkook/scheduler/package-summary.html)
+[调度器包 (snw.jkook.scheduler 包)](https://javadoc.jitpack.io/com/github/SNWCreations/JKook/0.48.0/javadoc/snw/jkook/scheduler/package-summary.html)
 
 ## 实现规范
 
@@ -38,6 +40,6 @@ JKook，一个 [Kook](https://kookapp.cn) 的 API 规范、以及 Kook 机器人
 
 ## 还有问题？
 
-请在 [JKook's Issue Tracker](https://github.com/SNWCreations/JKook/issues) 提问。
+来 [JKook 开发者社区](https://kook.top/aecCr6) 吧！
 
-或者在 「KOOK」 开发者中心 服务器里与我交谈。
+或者在 [「KOOK」 开发者中心](https://kook.top/cwznfo) 服务器里与我交谈。
