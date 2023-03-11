@@ -1,6 +1,4 @@
-# "Hello JKook!"
-
-本节将会教您从 0 开始制作一个基于 JKook 的，超级简单的 Kook 机器人插件。
+本节将会教您从 0 开始制作一个基于 JKook 的，超级简单的 KOOK 机器人插件。
 
 我们让这个插件实现了一个简单的 `/ping` 命令。
 
@@ -24,14 +22,14 @@ _前提是我们的机器人需要在这个服务器里。_
 
 ## 声明 Plugin
 
-请新建一个 Java 类，使其继承 `BasePlugin` 类 (位于 snw.jkook.plugin 包下)。API 实现在读取您的 JAR 时会构造这个类的实例来表示您的 Plugin 。
+请新建一个 Java 类，使其继承 `BasePlugin` 类 (位于 `snw.jkook.plugin` 包下)。API 实现在读取您的 JAR 时会构造这个类的实例来表示您的 Plugin 。
 
 之后的内容将此次新建的 Java 类命名为**核心类 (Core Class)**。
 
 您的核心类可能像这样：
 
 ```java
-package snw.pingbot;
+package snw.pings;
 
 // import 被忽略
 
@@ -40,17 +38,17 @@ public class Main extends BasePlugin {
     public void onLoad() {
         // 重写 onLoad 并不是必须的，但是您可以在此阶段做一些初始化工作，比如解压默认的配置文件 (saveDefaultConfig)
         // 三个方法内的日志记录也不是必须的，但是善用日志记录有助于描述 Bot 的运行状态！
-        getLogger().info("PingBot loaded successfully"); // getLogger() 返回的是一个 org.slf4j.Logger 的实例对象，为日志记录器
+        getLogger().info("Ping loaded successfully"); // getLogger() 返回的是一个 org.slf4j.Logger 的实例对象，为日志记录器
     }
 
     @Override
     public void onEnable() {
-        getLogger().info("PingBot enabled successfully");
+        getLogger().info("Ping enabled successfully");
     }
 
     @Override
     public void onDisable() {
-        getLogger().info("PingBot stopped");
+        getLogger().info("Ping stopped");
     }
 }
 ```
@@ -58,11 +56,11 @@ public class Main extends BasePlugin {
 之后，请在 src\main\resources 下创建一个名为 plugin.yml 的文件，用以下内容填充。
 
 ```yml
-name: PingBot
+name: Ping
 version: 0.1.0
 authors: ["<Your Name>"] # e.g. ["SNWCreations"]
 main: <Your Core Class path> # e.g. snw.pingbot.Main
-api-version: 0.37.3 # 注意，这个必不可少!
+api-version: 0.48.2 # 注意，这个必不可少!
 ```
 
 ## 用到的 JKook 内容解读
@@ -71,7 +69,7 @@ api-version: 0.37.3 # 注意，这个必不可少!
 
 首先，`/ping` 是一个命令，如何在 JKook 里编写一个命令呢？
 
-用 [JKookCommand](https://javadoc.jitpack.io/com/github/SNWCreations/JKook/0.37.3/javadoc/snw/jkook/command/JKookCommand.html) 类 (位于 `snw.jkook.command` 包下)。
+用 [JKookCommand](https://javadoc.jitpack.io/com/github/SNWCreations/JKook/0.48.2/javadoc/snw/jkook/command/JKookCommand.html) 类 (位于 `snw.jkook.command` 包下)。
 
 现在让我们看看 `JKookCommand` 类的**重要**方法 `setExecutor` 。
 
@@ -121,7 +119,7 @@ new JKookCommand("blah")
 
 第二个问题，命令面向的对象是谁？
 
-主要还是 Kook 用户。
+主要还是 KOOK 用户。
 
 后台执行这个命令是没有意义的。
 
@@ -145,7 +143,7 @@ new JKookCommand("ping")
             else {
                 getLogger().info("This command is not available for console.");
                 // 这个 else 块是可选的，但为了用户体验，最好还是提醒一下
-                // 另外，我们假设此执行器是在 Bot#onEnable 里写的，所以我们可以使用 getLogger() 。
+                // 另外，我们假设此执行器是在 Plugin#onEnable 里写的，所以我们可以使用 getLogger() 。
             }
         }
     )
@@ -155,7 +153,7 @@ new JKookCommand("ping")
 整个核心类大概是这样:
 
 ```java
-package snw.pingbot;
+package snw.ping;
 
 // import 被忽略
 
@@ -164,7 +162,7 @@ public class Main extends BasePlugin {
     public void onLoad() {
         // 重写 onLoad 并不是必须的，但是您可以在此阶段做一些初始化工作，比如解压默认的配置文件 (saveDefaultConfig)
         // 三个方法内的日志记录也不是必须的，但是善用日志记录有助于描述 Bot 的运行状态！
-        getLogger().info("PingBot loaded successfully"); // getLogger() 返回的是一个 org.slf4j.Logger 的实例对象，为日志记录器
+        getLogger().info("Ping loaded successfully"); // getLogger() 返回的是一个 org.slf4j.Logger 的实例对象，为日志记录器
     }
 
     @Override
@@ -180,25 +178,25 @@ public class Main extends BasePlugin {
                     else {
                         getLogger().info("This command is not available for console.");
                         // 这个 else 块是可选的，但为了用户体验，最好还是提醒一下
-                        // 另外，我们假设此执行器是在 Bot#onEnable 里写的，所以我们可以使用 getLogger() 。
+                        // 另外，我们假设此执行器是在 Plugin#onEnable 里写的，所以我们可以使用 getLogger() 。
                     }
                 }
             )
             .register();
-        getLogger().info("PingBot enabled successfully");
+        getLogger().info("Ping enabled successfully");
     }
 
     @Override
     public void onDisable() {
-        getLogger().info("PingBot stopped");
+        getLogger().info("Ping stopped");
     }
 }
 
 ```
 
-至此，这个 PingBot 就完成了。
+至此，这个 Ping 插件就完成了。
 
-Build 一下，拿着 JAR 到一个 API 实现那里去试试吧！
+构建，然后拿着 JAR 到一个 API 实现那里去试试吧！
 
 ## 总结
 
