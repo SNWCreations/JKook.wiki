@@ -1,5 +1,3 @@
-# JKook 开发文档
-
 JKook，一个 [KOOK](https://kookapp.cn) 的 API 规范、以及 KOOK 机器人插件开发框架。
 
 ## 入门教程
