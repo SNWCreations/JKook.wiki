@@ -1,5 +1,3 @@
-# JKook 实现规范 & 参考
-
 此文档是为准备编写 JKook 的实现的开发者准备的。
 
 ## 需要的知识
@@ -7,7 +5,7 @@
 开发一个 JKook 的实现，需要您对以下内容有深入了解：
 
 * ClassLoader 的使用、基本原理
-* Java 网络编程
+* Java 网络编程 (侧重于 WebSocket 与 Webhook 的实现)
 
 ## JKook 实现 的生命周期 & 细节
 
